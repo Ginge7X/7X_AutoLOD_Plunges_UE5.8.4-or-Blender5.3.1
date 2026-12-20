@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "sevenx_auto_lod"
+version = "1.1.0"
+name = "7X Auto LOD"
+tagline = "Simplify imported meshes and bake textures from originals"
+maintainer = "7X"
+type = "add-on"
+tags = ["Import-Export", "Mesh"]
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+[permissions]
+files = "Read models and their referenced textures from the chosen file"

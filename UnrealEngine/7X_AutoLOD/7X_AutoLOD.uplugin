@@ -1,0 +1,12 @@
+{
+    "FileVersion": 3,
+    "Version": 10100,
+    "VersionName": "1.1.0",
+    "FriendlyName": "7X Auto LOD",
+    "Description": "静态网格自动减面，保留原资产、材质和 UV，支持关卡内切换。",
+    "Category": "Editor",
+    "CreatedBy": "7X",
+    "CanContainContent": false,
+    "EnabledByDefault": true,
+    "Modules": [ { "Name": "SevenXAutoLOD", "Type": "Editor", "LoadingPhase": "PostEngineInit" } ]
+}

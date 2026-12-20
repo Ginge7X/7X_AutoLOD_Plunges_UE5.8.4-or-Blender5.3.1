@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.pdb
