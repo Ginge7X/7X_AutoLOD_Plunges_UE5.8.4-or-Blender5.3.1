@@ -1,4 +1,4 @@
-# 7X_AutoLOD_Plunges_UE5.8.4or-Blender5.3.1
+# 7X_AutoLOD_Plunges_UE5.8.4 or Blender5.3.1
 用于减低模型面数的插件（UE5.8.4或Blender）
 
 ## 7X Auto LOD 1.1.0
